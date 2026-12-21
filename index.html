@@ -319,6 +319,37 @@
     }
 
     /* ===== 即将上线卡片 ===== */
+    .product-card--ld201 {
+      position: relative;
+    }
+
+    .product-card--ld201 .product-link::after {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      content: "";
+      cursor: pointer;
+    }
+
+    .product-card--ld201:focus-within {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .product-card--ld201 .product-cover-caption {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 1;
+      padding: 3px 8px;
+      border-radius: 8px;
+      background: rgba(29, 25, 23, 0.88);
+      color: #fffdf8;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
     .product-card.coming {
       opacity: 0.65;
     }
@@ -469,10 +500,11 @@
       </div>
 
       <!-- LD201 -->
-      <div class="product-card">
+      <div id="ld201" class="product-card product-card--ld201">
         <div class="product-img-wrap">
           <span class="product-badge">LD201</span>
-          <img src="ui_screens/preview/ld201/frames/v1-00.webp" alt="LD201 测距测光表，前部光学窗口和顶部屏幕" loading="lazy">
+          <img src="ui_screens/preview/ld201/card-m3.webp" alt="LD201 装在银色徕卡 M3 上的合成外观示意" width="1200" height="900" loading="lazy" decoding="async">
+          <span class="product-cover-caption">M3 装机示意</span>
         </div>
         <div class="product-body">
           <div class="product-model">MODEL · LD201</div>
@@ -484,7 +516,7 @@
             <span class="feature-tag">冷靴安装</span>
           </div>
           <div class="product-actions">
-            <a href="ui_screens/preview/ld201/" class="product-link">
+            <a href="ui_screens/preview/ld201/" class="product-link" aria-label="LD201 外观预览">
               外观预览 <span class="arrow" aria-hidden="true">→</span>
             </a>
           </div>
