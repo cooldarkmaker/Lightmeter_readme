@@ -264,6 +264,32 @@
       transform: translateX(3px);
     }
 
+    .product-actions--l102 {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .product-actions--l102 .product-link {
+      min-height: 44px;
+      padding: 8px 12px;
+      white-space: nowrap;
+    }
+
+    .product-actions--l102 .product-preview-link {
+      border: 1px solid var(--accent);
+      background: var(--paper);
+      color: var(--accent);
+    }
+
+    .product-actions--l102 .product-preview-link:hover {
+      background: var(--accent-soft);
+    }
+
+    .product-actions--l102 .product-link:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
     .video-link {
       display: inline-flex;
       align-items: center;
@@ -402,9 +428,12 @@
             <span class="feature-tag">快门优先</span>
             <span class="feature-tag">EV 测光</span>
           </div>
-          <div class="product-actions">
+          <div class="product-actions product-actions--l102">
             <a href="https://cooldarkmaker.github.io/l102-manual" class="product-link">
               查看说明书 <span class="arrow">→</span>
+            </a>
+            <a href="ui_screens/preview/l102/" class="product-link product-preview-link">
+              外观预览 <span class="arrow" aria-hidden="true">→</span>
             </a>
             <span class="video-link" aria-disabled="true">
               ▶ 查看视频
