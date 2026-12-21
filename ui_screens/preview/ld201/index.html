@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="查看酷达 LD201 测距测光表的 360° 外观：拖动旋转、切换俯仰角度、放大查看。">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>LD201 外观预览 | 酷达</title>
+<link rel="stylesheet" href="./styles.css">
+<script src="./viewer.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#turntable">跳到外观预览</a>
+<header class="top wrap"><a class="brand" href="../../../" aria-label="返回酷达产品首页">酷达 <span>KUDA</span></a><span class="edition">LD201 / 外观预览</span></header>
+<main class="wrap layout">
+ <section class="viewer" aria-label="LD201 外观转台">
+  <div class="scene" id="turntable" tabindex="0" role="region" aria-label="LD201 外观，可拖动旋转" aria-describedby="viewer-help">
+   <img id="frame" src="./frames/v1-00.webp" width="680" height="680" alt="LD201 测距测光表：顶部屏幕、正面测距测光窗口和冷靴底座" draggable="false" fetchpriority="high">
+   <span class="online"><i></i> EXTERIOR</span><span class="angle" id="angle">000° <b>·</b> 标准</span>
+   <button id="reset" class="reset" type="button" title="复位 (0)" aria-label="复位：回到起始角度和 100% 缩放">↺</button>
+  </div>
+  <div class="controls">
+   <div class="orbit controls-row">
+    <button id="left" class="icon" type="button" aria-label="向左转 10 度">‹</button>
+    <label class="track"><span class="sr">水平角度</span><input id="yaw" type="range" min="0" max="35" step="1" value="0" aria-valuetext="0 度"></label>
+    <button id="right" class="icon" type="button" aria-label="向右转 10 度">›</button>
+   </div>
+   <div class="subcontrols">
+    <div class="seg" aria-label="俯仰角度">
+     <button type="button" data-level="0" aria-pressed="false">低位</button>
+     <button type="button" data-level="1" aria-pressed="true">标准</button>
+     <button type="button" data-level="2" aria-pressed="false">俯视</button>
+    </div>
+    <div class="zoom">
+     <button type="button" id="minus" aria-label="缩小">−</button>
+     <output id="scale">100%</output>
+     <button type="button" id="plus" aria-label="放大">+</button>
+    </div>
+   </div>
+  </div>
+  <p id="viewer-help" class="help">拖动旋转 · 滚轮或双指缩放 · 双击复位</p>
+  <noscript><p class="help">关闭了 JavaScript，仍可看默认角度。启用后可旋转。</p></noscript>
+  <p id="loadstatus" class="sr" role="status"></p>
+ </section>
+ <article class="intro">
+  <span class="eyebrow"><i></i> 测距测光表 / 外观</span>
+  <h1>LD201<span>.</span></h1><p class="lead">测距，也测光。</p>
+  <p class="desc">拖动查看前端的测距与测光窗口、顶部屏幕和相机冷靴底座。</p>
+  <dl class="specs"><div><dt>功能</dt><dd>测距 / 测光</dd></div><div><dt>安装方式</dt><dd>相机冷靴</dd></div></dl>
+  <p class="note">仅展示外观。图片是基于 CAD 的渲染，不是实物照片。</p>
+ </article>
+</main>
+<footer class="wrap foot"><span>KUDA / LD201</span><span>外观预览 · 360°</span></footer>
+</body></html>
