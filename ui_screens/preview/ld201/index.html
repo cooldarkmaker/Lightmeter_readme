@@ -3,22 +3,35 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="查看酷达 LD2 测距测光表的 360° 外观：拖动旋转、切换俯仰角度、放大查看。">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1016">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>LD2 外观预览 | 酷达</title>
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./styles.css?v=kuda-r03">
 <script src="./viewer.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#turntable">跳到外观预览</a>
-<header class="top wrap"><a class="brand" href="../../../" aria-label="返回酷达产品首页">酷达 <span>KUDA</span></a><span class="edition">LD2 / 外观预览</span></header>
+<header class="site-header">
+ <div class="wrap header-row">
+  <a class="brand" href="../../../" aria-label="返回酷达产品首页"><span aria-hidden="true" class="brand-mark">K</span><span class="brand-name">酷达 <span class="brand-word">KUDA</span></span></a>
+  <nav class="page-nav" aria-label="外观预览导航">
+   <span class="edition" aria-hidden="true">LD2 / 360°</span>
+   <a href="../../../"><span aria-hidden="true">‹</span> 产品首页</a>
+  </nav>
+ </div>
+</header>
 <main class="wrap layout">
+ <header class="intro">
+  <p class="eyebrow">测距测光表 / 外观</p>
+  <h1>LD2<span aria-hidden="true">.</span></h1>
+  <p class="lead">测距，也测光。</p>
+ </header>
  <section class="viewer" aria-label="LD2 外观转台">
+  <div class="viewer-head"><span class="eyebrow" aria-hidden="true">360° 外观</span><span class="angle" id="angle">000° <b>·</b> 标准</span></div>
   <div class="scene" id="turntable" tabindex="0" role="region" aria-label="LD2 外观，可拖动旋转" aria-describedby="viewer-help">
    <img id="frame" src="./frames/v1-00.webp" width="680" height="680" alt="LD2 测距测光表：顶部屏幕、正面测距测光窗口和冷靴底座" draggable="false" fetchpriority="high">
-   <span class="online"><i></i> EXTERIOR</span><span class="angle" id="angle">000° <b>·</b> 标准</span>
-   <button id="reset" class="reset" type="button" title="复位 (0)" aria-label="复位：回到起始角度和 100% 缩放">↺</button>
   </div>
   <div class="controls">
    <div class="orbit controls-row">
@@ -38,18 +51,19 @@
      <button type="button" id="plus" aria-label="放大">+</button>
     </div>
    </div>
+   <div class="controls-foot">
+    <p id="viewer-help" class="help">拖动旋转 · 滚轮或双指缩放 · 双击复位<br><span class="key-hint">方向键旋转 · + / − 缩放 · 0 复位</span><span class="touch-hint">在画布外滑动可滚动页面。</span></p>
+    <button id="reset" class="reset" type="button" title="复位 (0)" aria-label="复位：回到起始角度和 100% 缩放"><span aria-hidden="true">↺</span>复位</button>
+   </div>
   </div>
-  <p id="viewer-help" class="help">拖动旋转 · 滚轮或双指缩放 · 双击复位</p>
   <noscript><p class="help">关闭了 JavaScript，仍可看默认角度。启用后可旋转。</p></noscript>
   <p id="loadstatus" class="sr" role="status"></p>
  </section>
- <article class="intro">
-  <span class="eyebrow"><i></i> 测距测光表 / 外观</span>
-  <h1>LD2<span>.</span></h1><p class="lead">测距，也测光。</p>
+ <aside class="details" aria-label="LD2 外观信息">
   <p class="desc">拖动查看前端的测距与测光窗口、顶部屏幕和相机冷靴底座。</p>
   <dl class="specs"><div><dt>功能</dt><dd>测距 / 测光</dd></div><div><dt>安装方式</dt><dd>相机冷靴</dd></div></dl>
   <p class="note">仅展示外观。图片是基于 CAD 的渲染，不是实物照片。</p>
- </article>
+ </aside>
 </main>
-<footer class="wrap foot"><span>KUDA / LD2</span><span>外观预览 · 360°</span></footer>
+<footer class="wrap foot"><span>KUDA / LD2 · 360°</span><a href="../../../#ld201">返回产品卡片 <span aria-hidden="true">↗</span></a></footer>
 </body></html>
